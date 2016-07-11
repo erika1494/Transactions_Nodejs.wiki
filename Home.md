@@ -1,5 +1,6 @@
 Una transacción en un Sistema de Gestión de Bases de Datos (SGBD), es un conjunto de órdenes que se ejecutan formando una unidad de trabajo, es decir, en forma indivisible o atómica.
 Una transacción debe contar con ACID (un acrónimo inglés) que quiere decir: Atomicidad, Consistencia, Aislamiento y Durabilidad. Entonces para que un Sistema de Gestión de Bases de Datos sea considerado Transaccional, debe cumplir con estos criterios (ACID).
+<br>
 Para esto, el lenguaje de consulta de datos SQL (Structured Query Language), provee los mecanismos para especificar que un conjunto de acciones debe constituir una transacción.
 •	BEGIN TRAN: Especifica que va a empezar una transacción.
 •	COMMIT TRAN: Le indica al motor que puede considerar la transacción completada con éxito.
