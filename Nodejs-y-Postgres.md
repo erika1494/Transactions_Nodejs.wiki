@@ -1,1 +1,1 @@
-Para la conexión con base de datos, el lenguaje de programación Nodejs requiere algún módulo especial. En el caso de Postgres usa el módulo pg, así mismo para el manejo de transacciones no requiere otro módulo adicional, simplemente usa SQL.
+Para la conexión con base de datos, el lenguaje de programación Nodejs requiere de un módulo especial. En el caso de Postgres usa el módulo pg, así mismo para el manejo de transacciones no requiere otro módulo adicional, simplemente usa SQL.
